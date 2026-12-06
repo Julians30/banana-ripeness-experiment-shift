@@ -13,7 +13,7 @@ Julián Coronel-Reyes¹ \*, Alexander Haro-Sarango², Johnny Javier Triviño San
 ¹ Facultad de Ciencias Agropecuarias, Universidad Técnica de Machala, Machala, Ecuador · ² Escuela Profesional de Contabilidad, Universidad Peruana Unión, Lima, Peru · ³ Instituto Superior Universitario Bolivariano de Tecnología (ITB), Guayaquil, Ecuador
 \* Corresponding author: jcoronel1@utmachala.edu.ec
 
-**Current manuscript status (14 November 2026):** Submitted to *SN Computer Science* (Springer), as clarified by the author; editorial decision pending. The earlier submission to *Chemometrics and Intelligent Laboratory Systems* (25 October 2026) was rejected. The historical `results/chemolab_submission/` folder is retained for reproducibility and does not represent the current submission package.
+**Current editorial status (Editorial Manager author dashboard viewed 5 December 2026):** *SN Computer Science* (Springer Nature), manuscript **SNCS-D-26-10441**; **Initial Date Submitted: 13 November 2026**; **Current Status: Reviewers Assigned**; **Status Date: 29 November 2026**. This is **not acceptance or publication**. The submission title displayed in Editorial Manager is *Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction*; this differs from the historical project/manuscript title used above and in the repository citation. This update records editorial metadata only and does not alter the scientific files. The earlier submission to *Chemometrics and Intelligent Laboratory Systems* (25 October 2026) was rejected. The historical `results/chemolab_submission/` folder is retained for reproducibility and does not represent the current submission package.
 
 ## Reviewer quick guide
 
