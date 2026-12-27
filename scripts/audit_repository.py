@@ -229,12 +229,12 @@ for rel, expected_sha in CURRENT_ARTIFACT_SHA256.items():
 for required in [
     ROOT / "results" / "supplementary_tables_S1_S3" / "README.md",
     ROOT / "results" / "supplementary_tables_S1_S3" / "manifest.csv",
-    ROOT / "results" / "chemolab_submission" / "README.md",
-    ROOT / "results" / "chemolab_submission" / "figure_provenance.csv",
+    ROOT / "results" / "figure_package" / "README.md",
+    ROOT / "results" / "figure_package" / "figure_provenance.csv",
 ]:
     if not required.exists():
         fail(f"missing traceability file: {required.relative_to(ROOT)}")
-submission_map = (ROOT / "results/chemolab_submission/README.md").read_text(encoding="utf-8")
+submission_map = (ROOT / "results/figure_package/README.md").read_text(encoding="utf-8")
 for item in ["Table 1", "Table 7", "Table S6", "Figure 11", "Figure S12"]:
     if f"| {item}" not in submission_map and f"{item} |" not in submission_map:
         fail(f"submission map does not list {item}")
@@ -293,7 +293,7 @@ for phrase in [
     "Table_S1_reconstruction_count_audit.csv",
     "Table_S3_development_majority_no_skill_baseline.csv",
     "Table_S2_stage_matched_effective_sample_sizes.csv",
-    "chemolab_submission/README.md",
+    "figure_package/README.md",
     "config/PROTOCOL_V1.md",
     "nb17_positive_control_msc_calibrators",
     "external_support_distance_ratio",
@@ -336,8 +336,8 @@ for required in [
     nb15 / "feature_displacement.csv",
     nb15 / "pca_coefficients.csv",
     nb15 / "projection_coordinates.csv.gz",
-    ROOT / "results" / "chemolab_submission" / "README.md",
-    ROOT / "results" / "chemolab_submission" / "figure_provenance.csv",
+    ROOT / "results" / "figure_package" / "README.md",
+    ROOT / "results" / "figure_package" / "figure_provenance.csv",
     ROOT / "scripts" / "make_publication_figures.py",
     ROOT / "notebooks" / "post_hoc" / "17_POSITIVE_CONTROL_MSC_CALIBRATORS.ipynb",
     ROOT / "results" / "post_hoc" / "nb17_positive_control_msc_calibrators" / "A_summary.csv",
@@ -356,10 +356,10 @@ for name, expected in {
     got = key.get(name)
     if got is None or not math.isclose(float(got), float(expected), rel_tol=1e-4, abs_tol=1e-6):
         fail(f"NB14 key result mismatch: {name}: {got} vs {expected}")
-provenance_rows = (ROOT / "results/chemolab_submission/figure_provenance.csv").read_text(encoding="utf-8").strip().splitlines()[1:]
+provenance_rows = (ROOT / "results/figure_package/figure_provenance.csv").read_text(encoding="utf-8").strip().splitlines()[1:]
 if len(provenance_rows) != 26:
     fail(f"expected 26 current-submission figures (11 main + 15 supplementary), found {len(provenance_rows)}")
-figure_dir = ROOT / "results" / "chemolab_submission" / "figures"
+figure_dir = ROOT / "results" / "figure_package" / "figures"
 for row in provenance_rows:
     item, filename, expected_sha = row.split(",")[:3]
     png = figure_dir / filename

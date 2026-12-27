@@ -1,28 +1,26 @@
 # Banana Ripeness Experiment Shift
 
-![Submitted](https://img.shields.io/badge/Submitted-SN%20Computer%20Science%20%28Springer%29-2E6DA4?style=flat-square)
+![Submitted](https://img.shields.io/badge/Status-Under%20review-2E6DA4?style=flat-square)
 
 [![repository-audit](https://github.com/Julians30/banana-ripeness-experiment-shift/actions/workflows/repository-audit.yml/badge.svg)](https://github.com/Julians30/banana-ripeness-experiment-shift/actions/workflows/repository-audit.yml)
 
 Code, frozen analytical evidence, post-hoc robustness evidence and the submitted figures for:
 
-**Experiment Shift, Composition-Dependent Domain Normalization, and Probabilistic Reliability in Multisensor Banana Ripeness Classification: A Leakage-Safe Evaluation**
+**Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction**
 
 Julián Coronel-Reyes¹ \*, Alexander Haro-Sarango², Johnny Javier Triviño Sanchez³
 
 ¹ Facultad de Ciencias Agropecuarias, Universidad Técnica de Machala, Machala, Ecuador · ² Escuela Profesional de Contabilidad, Universidad Peruana Unión, Lima, Peru · ³ Instituto Superior Universitario Bolivariano de Tecnología (ITB), Guayaquil, Ecuador
 \* Corresponding author: jcoronel1@utmachala.edu.ec
 
-**Current editorial status (Editorial Manager author dashboard viewed 5 December 2026):** *SN Computer Science* (Springer Nature), manuscript **SNCS-D-26-10441**; **Initial Date Submitted: 13 November 2026**; **Current Status: Reviewers Assigned**; **Status Date: 29 November 2026**. This is **not acceptance or publication**. The submission title displayed in Editorial Manager is *Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction*; this differs from the historical project/manuscript title used above and in the repository citation. This update records editorial metadata only and does not alter the scientific files. The earlier submission to *Chemometrics and Intelligent Laboratory Systems* (25 October 2026) was rejected. The historical `results/chemolab_submission/` folder is retained for reproducibility and does not represent the current submission package.
-
 ## Reviewer quick guide
 
 | If you want to… | Go to |
 |---|---|
-| find the source of any table or figure of the manuscript | [`results/chemolab_submission/README.md`](results/chemolab_submission/README.md) |
+| find the source of any table or figure of the manuscript | [`results/figure_package/README.md`](results/figure_package/README.md) |
 | check a specific claim and its interpretation limits | [`docs/MANUSCRIPT_EVIDENCE_MAP.md`](docs/MANUSCRIPT_EVIDENCE_MAP.md) |
 | see the exact validation design, leakage rules and candidate grids (Table 2) | [`config/PROTOCOL_V1.md`](config/PROTOCOL_V1.md), `config/nested_loeo_protocol_v1.json` |
-| inspect the submitted figures | [`results/chemolab_submission/figures/`](results/chemolab_submission/figures/) (byte-identical to the images in the Word files) |
+| inspect the submitted figures | [`results/figure_package/figures/`](results/figure_package/figures/) (byte-identical to the images in the Word files) |
 | read the analysis code | NB01 in `notebooks/`; NB02–NB08 via `python scripts/rebuild_analysis_mirrors.py`; post-hoc NB09–NB12 and NB14–NB17 in `notebooks/post_hoc/` |
 | verify integrity in one command | `python scripts/audit_repository.py` (standard library only; also run by CI) |
 | regenerate all 26 figures | `pip install -r requirements-figures.txt`, then the commands under [Regenerate the figures](#regenerate-the-figures) |
@@ -54,7 +52,7 @@ The confirmatory evaluation uses nested **Leave-One-Experiment-Out (LOEO)** vali
 | **1. Frozen confirmatory pipeline** (NB01–NB08) | data audit and LOEO protocol, experiment-shift diagnostics, inner selection, outer evaluation, imbalance sensitivity, calibration (NB06-v1.1 authoritative), statistical inference, table packaging | `notebooks/01_…ipynb`, `archive/frozen_notebook_payloads/`, `config/`, `results/main_tables/`, `results/frozen_numeric_facts_nb08.json` |
 | **2. Explanatory additions** (after freezing) | count audit, stage-matched n, no-skill baseline (Tables S1–S3); TreeSHAP (Figure S1) | `results/supplementary_tables_S1_S3/` |
 | **3. Post-hoc robustness** (NB09–NB12, NB14–NB17) | random references; SNV and DOMAIN_Z; duplicate-aware and shared-signature analyses; prospective initial-window normalization and composition stress; displacement, loadings, projections, error localization; reliability diagrams; positive control, MSC, alternative calibrators | `results/post_hoc/`, `notebooks/post_hoc/` |
-| **Submission package** | table/figure map, the 26 submitted figures, their SHA-256 and their sources | `results/chemolab_submission/` |
+| **Submission package** | table/figure map, the 26 submitted figures, their SHA-256 and their sources | `results/figure_package/` |
 
 Layers 2 and 3 never modify frozen outer predictions, model rankings, calibration fits or confirmatory estimates.
 
@@ -144,7 +142,7 @@ results/
   frozen_numeric_facts_nb08.json
   supplementary_tables_S1_S3/  Tables S1–S3
   post_hoc/                    NB09–NB12 and NB14–NB17 exported evidence
-  chemolab_submission/         table/figure map, figures/, figure_sources/, figure_provenance.csv
+  figure_package/         table/figure map, figures/, figure_sources/, figure_provenance.csv
   table_manifest.csv, figure_manifest.csv
 scripts/
   audit_repository.py          read-only integrity audit

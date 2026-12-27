@@ -1,9 +1,9 @@
 """Post-processing of notebook-produced figures (Figs. 3, 6, S1-S3, S11) and of the NB16
-reliability diagrams (Figs. 4, 5, S4-S7) for the Chemometrics and Intelligent Laboratory Systems submission.
+reliability diagrams (Figs. 4, 5, S4-S7) for the manuscript submission.
 
-Inputs (tracked): results/chemolab_submission/figure_sources/notebook_figures/ (figures exactly as produced by
+Inputs (tracked): results/figure_package/figure_sources/notebook_figures/ (figures exactly as produced by
 NB04/NB07, NB05/NB08, NB06-v1.1/NB08, the TreeSHAP analysis and NB10-NB12) and
-results/chemolab_submission/figure_sources/nb16_reliability/ (NB16 outputs).
+results/figure_package/figure_sources/nb16_reliability/ (NB16 outputs).
 
 Usage:  python scripts/postprocess_notebook_figures.py --out figures_out
         python scripts/verify_figures.py figures_out          # byte/pixel comparison with the submitted figures
@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 from pypdf import PdfReader, PdfWriter
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / 'results' / 'chemolab_submission' / 'figure_sources'
+SRC = ROOT / 'results' / 'figure_package' / 'figure_sources'
 ap = argparse.ArgumentParser(); ap.add_argument('--out', default='figures_out'); OUT = ap.parse_args().out
 os.makedirs(OUT, exist_ok=True)
 P3 = str(SRC / 'notebook_figures') + '/'

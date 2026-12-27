@@ -56,6 +56,6 @@ PCA and UMAP are descriptive. For held-out projections, the embedding/preprocess
 Added after the confirmatory pipeline, without altering frozen outer predictions, model rankings, calibration fits or confirmatory numerical evidence:
 
 - count audit, development-majority no-skill baseline, stage-matched sample sizes, repeated-CV uncertainty for domain AUC, selection-loss panel and TreeSHAP explanation (Tables S1–S3, Figures 2, 3 and S1);
-- post-hoc robustness notebooks NB09–NB12 (random references, spectral normalization, duplicate-aware and shared-signature analyses), NB14–NB15 (prospective initial-window DOMAIN_Z, composition stress, feature displacement, loadings, projections), NB16 (reliability diagrams) and NB17 (positive control, MSC, alternative calibrators). Evidence: `results/post_hoc/`; map: `results/chemolab_submission/README.md`.
+- post-hoc robustness notebooks NB09–NB12 (random references, spectral normalization, duplicate-aware and shared-signature analyses), NB14–NB15 (prospective initial-window DOMAIN_Z, composition stress, feature displacement, loadings, projections), NB16 (reliability diagrams) and NB17 (positive control, MSC, alternative calibrators). Evidence: `results/post_hoc/`; map: `results/figure_package/README.md`.
 
 **Status:** validation design frozen before confirmatory model comparison. The explanatory clarifications above document how the frozen outputs map to the manuscript; they do not change `nested_loeo_protocol_v1.json`.

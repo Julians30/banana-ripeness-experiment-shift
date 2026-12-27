@@ -2,7 +2,7 @@
 
 Usage:  python scripts/verify_figures.py figures_out
 
-For every PNG in the given folder that also exists in results/chemolab_submission/figures/, reports whether the
+For every PNG in the given folder that also exists in results/figure_package/figures/, reports whether the
 files are byte-identical (SHA-256) and, if not, whether the decoded pixels are identical (requires Pillow + numpy).
 PNG bytes can differ across matplotlib/Pillow versions even when the drawing is unchanged.
 Exit status is 1 if any figure differs at pixel level.
@@ -11,7 +11,7 @@ import hashlib, os, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REF = ROOT / "results" / "chemolab_submission" / "figures"
+REF = ROOT / "results" / "figure_package" / "figures"
 new_dir = Path(sys.argv[1] if len(sys.argv) > 1 else "figures_out")
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 failed, checked = [], 0

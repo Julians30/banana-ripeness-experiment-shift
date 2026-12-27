@@ -21,7 +21,7 @@ python scripts/make_supplementary_tables_S1_S3.py \
 
 ## TreeSHAP scope
 
-The manuscript also includes (Figure S1) a **post-hoc explanatory** TreeSHAP analysis for spectral Random Forest and XGBoost models. It uses the **frozen NB03 hyperparameters** within each outer fold and is not used for model selection, hyperparameter tuning, or confirmatory inference. SHAP attribution is interpreted as model dependence/importance, **not causal biochemical evidence**. The submitted figure is `../chemolab_submission/figures/Figure_S1.png` (SHA-256 in `../chemolab_submission/figure_provenance.csv`).
+The manuscript also includes (Figure S1) a **post-hoc explanatory** TreeSHAP analysis for spectral Random Forest and XGBoost models. It uses the **frozen NB03 hyperparameters** within each outer fold and is not used for model selection, hyperparameter tuning, or confirmatory inference. SHAP attribution is interpreted as model dependence/importance, **not causal biochemical evidence**. The submitted figure is `../figure_package/figures/Figure_S1.png` (SHA-256 in `../figure_package/figure_provenance.csv`).
 
 ## Inferential scope
 
