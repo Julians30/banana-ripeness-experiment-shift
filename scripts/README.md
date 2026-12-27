@@ -53,7 +53,7 @@ python scripts/make_publication_figures.py --out figures_out
 
 ## `postprocess_notebook_figures.py`
 
-Produces Figures 3–6, S1–S7 and S11 from figures written by the analytical notebooks (`results/chemolab_submission/figure_sources/`): removes in-figure titles (journal rule) and replaces notebook-style labels with publication labels. Plot pixels are not modified; NB16 PDFs are cropped through the PDF CropBox and stay vector.
+Produces Figures 3–6, S1–S7 and S11 from figures written by the analytical notebooks (`results/figure_package/figure_sources/`): removes in-figure titles (journal rule) and replaces notebook-style labels with publication labels. Plot pixels are not modified; NB16 PDFs are cropped through the PDF CropBox and stay vector.
 
 ```bash
 python scripts/postprocess_notebook_figures.py --out figures_out
@@ -61,7 +61,7 @@ python scripts/postprocess_notebook_figures.py --out figures_out
 
 ## `verify_figures.py`
 
-Compares regenerated PNGs with the submitted figures in `results/chemolab_submission/figures/` (byte identity, then pixel identity):
+Compares regenerated PNGs with the submitted figures in `results/figure_package/figures/` (byte identity, then pixel identity):
 
 ```bash
 python scripts/verify_figures.py figures_out

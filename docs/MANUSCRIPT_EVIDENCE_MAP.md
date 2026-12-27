@@ -1,10 +1,10 @@
 # Manuscript evidence map
 
-Claim-level traceability for the manuscript submitted to *Chemometrics and Intelligent Laboratory Systems*:
+Claim-level traceability for the manuscript:
 
-**Experiment Shift, Composition-Dependent Domain Normalization, and Probabilistic Reliability in Multisensor Banana Ripeness Classification: A Leakage-Safe Evaluation**
+**Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction**
 
-Table and figure numbers below are those of the submitted manuscript. The item-by-item source map (every table and figure, with the SHA-256 of every embedded figure) is in [`../results/chemolab_submission/README.md`](../results/chemolab_submission/README.md).
+Table and figure numbers below are those of the submitted manuscript. The item-by-item source map (every table and figure, with the SHA-256 of every embedded figure) is in [`../results/figure_package/README.md`](../results/figure_package/README.md).
 
 ## Evidence layers
 

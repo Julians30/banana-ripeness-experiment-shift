@@ -1,6 +1,6 @@
-# Chemometrics and Intelligent Laboratory Systems submission — evidence map
+# Manuscript figure and table evidence map
 
-This directory maps every table and figure of the manuscript **"Experiment Shift, Composition-Dependent Domain Normalization, and Probabilistic Reliability in Multisensor Banana Ripeness Classification: A Leakage-Safe Evaluation"** to its source in this repository.
+This directory maps every table and figure of the manuscript **"Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction"** to its source in this repository.
 
 Layers:
 

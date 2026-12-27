@@ -32,7 +32,7 @@ keywords:
   - leakage-safe validation
 preferred-citation:
   type: article
-  title: "Experiment Shift, Composition-Dependent Domain Normalization, and Probabilistic Reliability in Multisensor Banana Ripeness Classification: A Leakage-Safe Evaluation"
+  title: "Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction"
   authors:
     - family-names: "Coronel-Reyes"
       given-names: "Julián"
@@ -47,4 +47,4 @@ preferred-citation:
       affiliation: "Instituto Superior Universitario Bolivariano de Tecnología (ITB), Guayaquil, Ecuador"
       email: "jjtrivino2@itb.edu.ec"
   year: 2026
-  notes: "Manuscript submitted to SN Computer Science (Springer), as clarified by the author 14 November 2026. Earlier submission to Chemometrics and Intelligent Laboratory Systems was rejected. Update with journal DOI after publication."
+  notes: "Manuscript under review. Update with journal DOI after publication."

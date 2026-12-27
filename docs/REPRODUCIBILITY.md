@@ -122,7 +122,7 @@ All post-hoc notebooks (NB09–NB12, NB14–NB17) are in `notebooks/post_hoc/`, 
 
 ## Publication figures
 
-All 26 figures embedded in the submitted manuscript and supplementary file are in `results/chemolab_submission/figures/` (PNG as embedded, plus vector PDF where available); their SHA-256 values are listed in `results/chemolab_submission/figure_provenance.csv` and checked by the audit. They can be regenerated from tracked files:
+All 26 figures embedded in the submitted manuscript and supplementary file are in `results/figure_package/figures/` (PNG as embedded, plus vector PDF where available); their SHA-256 values are listed in `results/figure_package/figure_provenance.csv` and checked by the audit. They can be regenerated from tracked files:
 
 ```bash
 pip install -r requirements-figures.txt
@@ -131,7 +131,7 @@ python scripts/postprocess_notebook_figures.py --out figures_out    # Figs. 3-6,
 python scripts/verify_figures.py figures_out
 ```
 
-With the versions in `requirements-figures.txt` all 26 PNGs are byte-identical to the submitted files; other matplotlib/Pillow versions may change PNG encoding or anti-aliasing. `postprocess_notebook_figures.py` only removes in-figure titles and re-typesets labels of figures produced by the analytical notebooks (inputs in `results/chemolab_submission/figure_sources/`); plot pixels are not modified.
+With the versions in `requirements-figures.txt` all 26 PNGs are byte-identical to the submitted files; other matplotlib/Pillow versions may change PNG encoding or anti-aliasing. `postprocess_notebook_figures.py` only removes in-figure titles and re-typesets labels of figures produced by the analytical notebooks (inputs in `results/figure_package/figure_sources/`); plot pixels are not modified.
 
 ## Repository integrity audit
 

@@ -1,4 +1,4 @@
-"""Publication figures for the Chemometrics and Intelligent Laboratory Systems submission (Figs. 1, 2, 7-11; S8-S10, S12-S15).
+"""Publication figures for the manuscript submission (Figs. 1, 2, 7-11; S8-S10, S12-S15).
 
 Redraws every figure from the exported result tables in results/post_hoc/ (NB14, NB15) and from the values of manuscript
 Table 3; no model, calibrator or embedding is refitted. Common style: no in-figure titles (titles belong in the captions),
